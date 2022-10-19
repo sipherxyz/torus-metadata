@@ -1,22 +1,18 @@
 /* eslint-disable import/first */
+import "./env";
+
 import { errors } from "celebrate";
 import compression from "compression";
 import cors from "cors";
-import dotenv from "dotenv";
 import express from "express";
 import helmet from "helmet";
 import { createServer } from "http";
 import log from "loglevel";
 import morgan from "morgan";
-import path from "path";
 
 log.enableAll();
 
-const envPath = path.resolve(".", process.env.NODE_ENV !== "production" ? ".env.development" : ".env");
 // setup environment
-dotenv.config({
-  path: envPath,
-});
 
 // bring all routes here
 import { setupIoListeners, setupSocketIo, setupSocketMiddleware } from "./database/socket";

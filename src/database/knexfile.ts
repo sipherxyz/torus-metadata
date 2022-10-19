@@ -1,3 +1,5 @@
+import "../env";
+
 import { Knex } from "knex";
 import log from "loglevel";
 
