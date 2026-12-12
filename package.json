@@ -30,7 +30,7 @@
     "@toruslabs/loglevel-sentry": "^4.0.0",
     "celebrate": "^15.0.1",
     "cids": "^1.1.9",
-    "compression": "^1.7.4",
+    "compression": "^1.8.2",
     "cors": "^2.8.5",
     "dotenv": "^16.0.1",
     "elliptic": "^6.5.4",
